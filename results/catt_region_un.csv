@@ -1,0 +1,17 @@
+"Outcome","group","est","lo","hi","P_pos"
+"Recycling or reuse of materials","Northern Europe (UN)",0.0725071064351252,0.0351668336353779,0.10886307499053,0.99976
+"Recycling or reuse of materials","Western Europe (UN)",0.0743140475723432,0.026001567473685,0.118229471566694,0.998
+"Recycling or reuse of materials","Southern Europe (UN)",0.0773614239737483,0.0417912118360614,0.114745006296322,0.9998
+"Recycling or reuse of materials","Eastern Europe (UN)",0.0983158249741667,0.0508358214085681,0.149049428024872,1
+"Reducing consumption of natural resources","Northern Europe (UN)",0.0856182118105467,0.0432178039673344,0.125664151603992,0.99976
+"Reducing consumption of natural resources","Western Europe (UN)",0.0906352737874257,0.0500045644193485,0.131193163272414,0.99996
+"Reducing consumption of natural resources","Southern Europe (UN)",0.0919803609361035,0.0537195697909691,0.132014936212006,1
+"Reducing consumption of natural resources","Eastern Europe (UN)",0.0979738815940111,0.0557865832600559,0.143656927752803,1
+"Saving energy or switching to sustainable energy sources","Northern Europe (UN)",0.0700721273945226,0.0309504807566232,0.108281422313534,0.99972
+"Saving energy or switching to sustainable energy sources","Western Europe (UN)",0.0673602998628004,0.0272901364224787,0.106494635776513,0.99928
+"Saving energy or switching to sustainable energy sources","Southern Europe (UN)",0.0795665443188371,0.0365107342624023,0.122481100473423,0.99964
+"Saving energy or switching to sustainable energy sources","Eastern Europe (UN)",0.0814139359275207,0.0371013286043389,0.128234472901388,0.9998
+"Developing sustainable products or services","Northern Europe (UN)",0.123314887359055,0.0731895729592629,0.172435599034459,1
+"Developing sustainable products or services","Western Europe (UN)",0.130603722207432,0.0774702709691626,0.183434418817464,1
+"Developing sustainable products or services","Southern Europe (UN)",0.117766469186061,0.0717742467282872,0.16451635500363,1
+"Developing sustainable products or services","Eastern Europe (UN)",0.120304376990058,0.0721499916362916,0.17035049382254,1

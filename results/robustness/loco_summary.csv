@@ -1,0 +1,5 @@
+"Outcome","min_est","max_est","min_lo","all_exclude_zero","country_min","country_max"
+"Developing sustainable products or services",0.100487460094058,0.142701012015818,0.0665151792925101,TRUE,"France","Luxembourg"
+"Recycling or reuse of materials",0.0578682796412387,0.0959978060459277,0.0248277756513348,TRUE,"Romania","Portugal"
+"Reducing consumption of natural resources",0.0747072882987443,0.115443458154257,0.0417296512234932,TRUE,"Italy","Portugal"
+"Saving energy or switching to sustainable energy sources",0.0538820684008704,0.0952250593774168,0.0187161090577443,TRUE,"Belgium","Austria"

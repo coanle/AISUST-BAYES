@@ -1,0 +1,61 @@
+"Outcome","Indicator","Group","est","lo","hi","P_pos"
+"Recycling or reuse of materials","Strategy or action plan to digitalise","Yes",0.058356051504838,0.0254993720223311,0.0898038215031829,0.99876
+"Recycling or reuse of materials","Strategy or action plan to digitalise","No",0.0755325752770317,0.0358373089344627,0.114354391796651,0.99992
+"Recycling or reuse of materials","Strategy or action plan to digitalise","Yes - No",-0.0171765237721937,-0.0393482688927364,0.0012586039116652,0.03156
+"Recycling or reuse of materials","New organisation of management or business model","Yes",0.0630642355553848,0.0267446134519396,0.0965803242122025,0.9984
+"Recycling or reuse of materials","New organisation of management or business model","No",0.0702169508573126,0.0340034314772464,0.105631813950694,0.99992
+"Recycling or reuse of materials","New organisation of management or business model","Yes - No",-0.0071527153019278,-0.0213262626839007,0.00173139713202238,0.04896
+"Recycling or reuse of materials","Lack of skills as a barrier to digitalisation","Yes",0.060500247699003,0.0248091849625338,0.0931041372451167,0.99664
+"Recycling or reuse of materials","Lack of skills as a barrier to digitalisation","No",0.0707210743523687,0.0333823518581152,0.106930385024323,0.99992
+"Recycling or reuse of materials","Lack of skills as a barrier to digitalisation","Yes - No",-0.0102208266533658,-0.0296595884662879,0.00257573964814368,0.07464
+"Recycling or reuse of materials","Good availability of skilled staff in the area","Yes",0.0678447559680121,0.0310918836995357,0.104642477280226,0.99992
+"Recycling or reuse of materials","Good availability of skilled staff in the area","No",0.0688968361144421,0.0311155109552128,0.105496569006788,0.99984
+"Recycling or reuse of materials","Good availability of skilled staff in the area","Yes - No",-0.00105208014642999,-0.0167219590401269,0.033544302740683,0.276
+"Recycling or reuse of materials","Good business infrastructure in the area","Yes",0.0685739647233739,0.0325556128096178,0.103061680446941,0.99992
+"Recycling or reuse of materials","Good business infrastructure in the area","No",0.0661961719682358,0.0289201797914191,0.103280239524829,0.99936
+"Recycling or reuse of materials","Good business infrastructure in the area","Yes - No",0.00237779275513816,-0.0129879232859561,0.0201119249831744,0.67616
+"Reducing consumption of natural resources","Strategy or action plan to digitalise","Yes",0.0712097539504014,0.0357945561804344,0.107045341877568,0.99936
+"Reducing consumption of natural resources","Strategy or action plan to digitalise","No",0.0812140029878433,0.0431222655302667,0.119117466940363,0.99988
+"Reducing consumption of natural resources","Strategy or action plan to digitalise","Yes - No",-0.010004249037442,-0.0233147873215853,0.00505471809952407,0.06836
+"Reducing consumption of natural resources","New organisation of management or business model","Yes",0.0751166916383943,0.0389117053379693,0.111227184034252,0.99964
+"Reducing consumption of natural resources","New organisation of management or business model","No",0.0776896204449196,0.0409699228730889,0.114133617779458,0.99988
+"Reducing consumption of natural resources","New organisation of management or business model","Yes - No",-0.00257292880652528,-0.0106724359313656,0.0048309700775022,0.18364
+"Reducing consumption of natural resources","Lack of skills as a barrier to digitalisation","Yes",0.0725728834816674,0.0371395164784717,0.107526975421022,0.99916
+"Reducing consumption of natural resources","Lack of skills as a barrier to digitalisation","No",0.0783736863137189,0.04135485027675,0.115070708636166,0.99988
+"Reducing consumption of natural resources","Lack of skills as a barrier to digitalisation","Yes - No",-0.00580080283205151,-0.0162836809925915,0.0034176692012444,0.07616
+"Reducing consumption of natural resources","Good availability of skilled staff in the area","Yes",0.0767960929239233,0.0407668192160568,0.11345329085105,0.99988
+"Reducing consumption of natural resources","Good availability of skilled staff in the area","No",0.0772813208416553,0.0390210577797632,0.114129138150889,0.99988
+"Reducing consumption of natural resources","Good availability of skilled staff in the area","Yes - No",-0.000485227917731988,-0.00816949527333121,0.0181892118385133,0.24796
+"Reducing consumption of natural resources","Good business infrastructure in the area","Yes",0.0771368353800662,0.0409011103877645,0.113166224831727,0.99988
+"Reducing consumption of natural resources","Good business infrastructure in the area","No",0.0759663384678518,0.0387024178651855,0.112415623252121,0.9996
+"Reducing consumption of natural resources","Good business infrastructure in the area","Yes - No",0.0011704969122144,-0.00950189010688801,0.0149284793417376,0.63452
+"Saving energy or switching to sustainable energy sources","Strategy or action plan to digitalise","Yes",0.0615924327120706,0.0221961257811208,0.0991515634546312,0.99732
+"Saving energy or switching to sustainable energy sources","Strategy or action plan to digitalise","No",0.0701145004137491,0.0280802687797148,0.110705193170156,0.99892
+"Saving energy or switching to sustainable energy sources","Strategy or action plan to digitalise","Yes - No",-0.0085220677016785,-0.0237177472991202,0.00347592027837677,0.05364
+"Saving energy or switching to sustainable energy sources","New organisation of management or business model","Yes",0.0658488305651236,0.0251228028827154,0.106733641774594,0.99832
+"Saving energy or switching to sustainable energy sources","New organisation of management or business model","No",0.0667734042940037,0.0265323913330475,0.105495988362296,0.99876
+"Saving energy or switching to sustainable energy sources","New organisation of management or business model","Yes - No",-0.000924573728880089,-0.00920483422181713,0.00611502226505419,0.25192
+"Saving energy or switching to sustainable energy sources","Lack of skills as a barrier to digitalisation","Yes",0.0622148403013953,0.0230115979175762,0.0991127803436595,0.99764
+"Saving energy or switching to sustainable energy sources","Lack of skills as a barrier to digitalisation","No",0.0678650064124713,0.0266597929930048,0.107572994125928,0.99876
+"Saving energy or switching to sustainable energy sources","Lack of skills as a barrier to digitalisation","Yes - No",-0.00565016611107594,-0.0168610548058953,0.00367104615728101,0.0994
+"Saving energy or switching to sustainable energy sources","Good availability of skilled staff in the area","Yes",0.0665723492914132,0.0256164477262124,0.105930567488554,0.99856
+"Saving energy or switching to sustainable energy sources","Good availability of skilled staff in the area","No",0.0664656129372451,0.0251919844794526,0.105350324963228,0.99892
+"Saving energy or switching to sustainable energy sources","Good availability of skilled staff in the area","Yes - No",0.000106736354168027,-0.0109683599873331,0.0139872848970641,0.48444
+"Saving energy or switching to sustainable energy sources","Good business infrastructure in the area","Yes",0.0664907722717861,0.0262701436884088,0.105000419786725,0.99856
+"Saving energy or switching to sustainable energy sources","Good business infrastructure in the area","No",0.0668179214301815,0.0259642954758121,0.107779510591644,0.99868
+"Saving energy or switching to sustainable energy sources","Good business infrastructure in the area","Yes - No",-0.000327149158395441,-0.0188467165297173,0.00935332747872287,0.555
+"Developing sustainable products or services","Strategy or action plan to digitalise","Yes",0.106087606810981,0.0549696521467902,0.15656038439395,0.99988
+"Developing sustainable products or services","Strategy or action plan to digitalise","No",0.102734113037747,0.0566174062559906,0.151689600373382,1
+"Developing sustainable products or services","Strategy or action plan to digitalise","Yes - No",0.00335349377323355,-0.0514686001512744,0.0160819187644708,0.85872
+"Developing sustainable products or services","New organisation of management or business model","Yes",0.105346804167503,0.0561270749509054,0.155095253459598,0.99952
+"Developing sustainable products or services","New organisation of management or business model","No",0.103707650136869,0.0576477021749799,0.151410455019539,1
+"Developing sustainable products or services","New organisation of management or business model","Yes - No",0.00163915403063362,-0.0184396876251782,0.0102682891182083,0.79412
+"Developing sustainable products or services","Lack of skills as a barrier to digitalisation","Yes",0.095023208246437,0.0232691180662307,0.149108507546317,0.99392
+"Developing sustainable products or services","Lack of skills as a barrier to digitalisation","No",0.106977169852176,0.0582611499787609,0.164533672989477,1
+"Developing sustainable products or services","Lack of skills as a barrier to digitalisation","Yes - No",-0.0119539616057387,-0.116950122013807,0.00847296417508415,0.6174
+"Developing sustainable products or services","Good availability of skilled staff in the area","Yes",0.104228556707206,0.056724981438187,0.153667069766078,1
+"Developing sustainable products or services","Good availability of skilled staff in the area","No",0.104034204851361,0.0574184817875363,0.151792865827002,1
+"Developing sustainable products or services","Good availability of skilled staff in the area","Yes - No",0.000194351855845682,-0.030619795717694,0.0206643929121517,0.44212
+"Developing sustainable products or services","Good business infrastructure in the area","Yes",0.105079880425033,0.0583220074263277,0.15292646710731,1
+"Developing sustainable products or services","Good business infrastructure in the area","No",0.0969547810780301,0.0414737202303505,0.14501725900628,0.99728
+"Developing sustainable products or services","Good business infrastructure in the area","Yes - No",0.00812509934700313,-0.00862181350179694,0.0613129137217735,0.87168

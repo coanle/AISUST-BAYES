@@ -1,0 +1,29 @@
+"Outcome","group","est","lo","hi","P_pos"
+"Recycling or reuse of materials","Northern Europe",0.0635936949067729,0.0245805547541953,0.100897692511887,0.99468
+"Recycling or reuse of materials","Western Europe",0.0720484092679195,0.0344842094954832,0.107967388450046,0.99852
+"Recycling or reuse of materials","Central Europe",0.0660261553746599,-0.0495616698477323,0.12996064703173,0.90212
+"Recycling or reuse of materials","Southern Europe",0.0670736147916215,0.0327537283151484,0.104057866358887,0.99976
+"Recycling or reuse of materials","Baltic States",0.101296105900712,0.0423010996173743,0.155109506322999,0.996
+"Recycling or reuse of materials","Central Eastern Europe",0.0935514485520264,0.0416628035495243,0.149407594724585,0.99968
+"Recycling or reuse of materials","Eastern Europe",0.105816518862609,0.0514713173018284,0.202370854319704,0.99992
+"Reducing consumption of natural resources","Northern Europe",0.0802101963740381,0.00689720659173475,0.123847237998844,0.9824
+"Reducing consumption of natural resources","Western Europe",0.0912883199086904,0.0515248265379613,0.131930560155357,0.99996
+"Reducing consumption of natural resources","Central Europe",0.0860097022054926,0.0337419033528052,0.13111960518428,0.99436
+"Reducing consumption of natural resources","Southern Europe",0.0882065876696596,0.0491930520389093,0.12844797653024,0.99988
+"Reducing consumption of natural resources","Baltic States",0.095613039229171,0.0427410155530718,0.143542223459807,0.99596
+"Reducing consumption of natural resources","Central Eastern Europe",0.0997239993710895,0.0550693422862002,0.151716728884062,0.99992
+"Reducing consumption of natural resources","Eastern Europe",0.0983285302016572,0.0572355043182973,0.142113103864246,0.99996
+"Saving energy or switching to sustainable energy sources","Northern Europe",0.0648396574229478,0.0209063483956301,0.103780569793539,0.99532
+"Saving energy or switching to sustainable energy sources","Western Europe",0.0702664252151425,0.0298543681514116,0.110029321749161,0.99896
+"Saving energy or switching to sustainable energy sources","Central Europe",0.0622239699552326,0.00188874003308345,0.106031613142414,0.97708
+"Saving energy or switching to sustainable energy sources","Southern Europe",0.0778077329643577,0.0345119403687485,0.120920605148808,0.99912
+"Saving energy or switching to sustainable energy sources","Baltic States",0.0789060348484746,0.0265345033109075,0.127218736428072,0.9922
+"Saving energy or switching to sustainable energy sources","Central Eastern Europe",0.0818593763555857,0.036388648363678,0.131599515603132,0.99948
+"Saving energy or switching to sustainable energy sources","Eastern Europe",0.0823943447001577,0.037045620657709,0.131169784627904,0.99944
+"Developing sustainable products or services","Northern Europe",0.116136833756886,0.0577037452821263,0.169965279457135,0.99776
+"Developing sustainable products or services","Western Europe",0.131415499059929,0.0769279123686421,0.185195601119551,0.99996
+"Developing sustainable products or services","Central Europe",0.13140266860304,0.0706395069914179,0.187076150554687,0.99864
+"Developing sustainable products or services","Southern Europe",0.12113764197172,0.0724914352900066,0.171406950535962,1
+"Developing sustainable products or services","Baltic States",0.129601967246893,0.0730731241800485,0.184950749753357,0.99916
+"Developing sustainable products or services","Central Eastern Europe",0.115477747818889,0.0685011199031375,0.166051777488986,1
+"Developing sustainable products or services","Eastern Europe",0.119209141147459,0.0713183413432611,0.16920093506897,1

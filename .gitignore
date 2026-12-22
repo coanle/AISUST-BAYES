@@ -1,0 +1,8 @@
+# Survey microdata and datasets derived from them (GESIS data cannot be redistributed)
+data/*
+!data/README.md
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData

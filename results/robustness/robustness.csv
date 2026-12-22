@@ -1,0 +1,33 @@
+"Specification","Outcome","est","lo","hi"
+"Main: nearest 1:1, logit PS","Recycling or reuse of materials",0.0777220372311939,0.0459723754864035,0.110485520441039
+"Nearest 1:1 with replacement","Recycling or reuse of materials",0.0772386968547615,0.043240103366202,0.110572523740036
+"Caliper 0.2 SD of logit PS","Recycling or reuse of materials",0.078188428396533,0.0470269074966322,0.109289999443426
+"PS estimated by BART","Recycling or reuse of materials",0.0832062180597105,0.0524717630657176,0.115044469869088
+"Without ODT","Recycling or reuse of materials",0.104908682336611,0.0727602940538859,0.136954962681078
+"No matching, BART (ATT)","Recycling or reuse of materials",0.0698083762746314,0.0445389255462756,0.0941166116354983
+"BART propensity weighting (ATT)","Recycling or reuse of materials",0.0698173840516708,0.0439484031483993,0.0941333988830588
+"No matching, BART (ATE, all SMEs)","Recycling or reuse of materials",0.0680792145890222,0.033930165315609,0.0987687243134166
+"Main: nearest 1:1, logit PS","Reducing consumption of natural resources",0.0791704745358807,0.0465530294703942,0.11336715020893
+"Nearest 1:1 with replacement","Reducing consumption of natural resources",0.0737747051496647,0.0389795244850459,0.110020504422072
+"Caliper 0.2 SD of logit PS","Reducing consumption of natural resources",0.078820906436922,0.0451883348877152,0.112335522613324
+"PS estimated by BART","Reducing consumption of natural resources",0.0933728670120891,0.0601397563747297,0.127176684905117
+"Without ODT","Reducing consumption of natural resources",0.129522770874104,0.0961484151358489,0.163160258386884
+"No matching, BART (ATT)","Reducing consumption of natural resources",0.0926888125758232,0.0660558383699434,0.119043596345129
+"BART propensity weighting (ATT)","Reducing consumption of natural resources",0.0930240995649361,0.0660394377868924,0.120671539183151
+"No matching, BART (ATE, all SMEs)","Reducing consumption of natural resources",0.0802069725832112,0.0455237226511871,0.115539228365534
+"Main: nearest 1:1, logit PS","Saving energy or switching to sustainable energy sources",0.0583156610828291,0.0250434722017353,0.0919696638977958
+"Nearest 1:1 with replacement","Saving energy or switching to sustainable energy sources",0.0644267920206095,0.0304130796491394,0.0994998156978712
+"Caliper 0.2 SD of logit PS","Saving energy or switching to sustainable energy sources",0.0583440635491042,0.0244559592738739,0.0930005690003443
+"PS estimated by BART","Saving energy or switching to sustainable energy sources",0.0788415463484304,0.0453251056033364,0.111546228756321
+"Without ODT","Saving energy or switching to sustainable energy sources",0.0953879156992219,0.0623675239349041,0.129446812397239
+"No matching, BART (ATT)","Saving energy or switching to sustainable energy sources",0.073251904744441,0.0461333298848358,0.100219299164675
+"BART propensity weighting (ATT)","Saving energy or switching to sustainable energy sources",0.0739126870512904,0.0464999791743035,0.101478746103739
+"No matching, BART (ATE, all SMEs)","Saving energy or switching to sustainable energy sources",0.073584611301491,0.0426724519019801,0.102851863378919
+"Main: nearest 1:1, logit PS","Developing sustainable products or services",0.112231756865072,0.0791733407365187,0.144798110481638
+"Nearest 1:1 with replacement","Developing sustainable products or services",0.116814130946123,0.0808322002467999,0.154433316924191
+"Caliper 0.2 SD of logit PS","Developing sustainable products or services",0.111704217726489,0.0767237840677977,0.146118236054885
+"PS estimated by BART","Developing sustainable products or services",0.135165094466161,0.101983090631514,0.168118039428255
+"Without ODT","Developing sustainable products or services",0.133132924842337,0.0997832682893764,0.167264499798961
+"No matching, BART (ATT)","Developing sustainable products or services",0.125984936322401,0.0981757837130675,0.154348893605325
+"BART propensity weighting (ATT)","Developing sustainable products or services",0.126262697574209,0.0982896014032498,0.155349916305537
+"No matching, BART (ATE, all SMEs)","Developing sustainable products or services",0.119221724975473,0.0919106131033002,0.147130637572015

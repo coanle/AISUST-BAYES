@@ -1,0 +1,13 @@
+"Outcome","group","est","lo","hi","P_pos"
+"Recycling or reuse of materials","Micro",0.0822252859052251,0.0452646708449244,0.120181874928528,0.99984
+"Recycling or reuse of materials","Small",0.0819379474143216,0.0460254282190553,0.118585501918445,0.99984
+"Recycling or reuse of materials","Medium",0.0733574801954634,0.0393262828215518,0.107820265469793,0.99984
+"Reducing consumption of natural resources","Micro",0.0916579229215482,0.0516806894666232,0.129516769931562,0.99976
+"Reducing consumption of natural resources","Small",0.0928779501308019,0.0551790835803886,0.130660360556818,1
+"Reducing consumption of natural resources","Medium",0.0882784666415623,0.0522281417111298,0.126807817391771,1
+"Saving energy or switching to sustainable energy sources","Micro",0.0772900813701725,0.0355755820748469,0.117625752397714,0.99984
+"Saving energy or switching to sustainable energy sources","Small",0.0746442026111728,0.0354716913800194,0.113459617398556,0.99988
+"Saving energy or switching to sustainable energy sources","Medium",0.0692952631535235,0.032768133567848,0.106339177571274,0.99984
+"Developing sustainable products or services","Micro",0.120892126765385,0.0743926512437011,0.16508991391853,1
+"Developing sustainable products or services","Small",0.124693583977522,0.0770954435712044,0.171476810366532,1
+"Developing sustainable products or services","Medium",0.124531009322388,0.0757811487053345,0.172331891558205,1

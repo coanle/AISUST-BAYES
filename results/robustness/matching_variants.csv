@@ -1,0 +1,6 @@
+"Specification","matched_treated","matched_controls"
+"Main: nearest 1:1, logit PS",1474,1474
+"Nearest 1:1 with replacement",1474,1158
+"Caliper 0.2 SD of logit PS",1474,1474
+"PS estimated by BART",1474,1474
+"Without ODT",1474,1474

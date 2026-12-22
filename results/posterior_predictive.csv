@@ -1,0 +1,9 @@
+"Outcome","group","observed","est","lo","hi","ppp"
+"Recycling or reuse of materials","AI adopters",0.729308005427408,0.728494572591588,0.698100407055631,0.760515603799186,0.491
+"Recycling or reuse of materials","Matched non-adopters",0.628900949796472,0.631476255088195,0.600407055630936,0.66216078697422,0.571
+"Reducing consumption of natural resources","AI adopters",0.656037991858887,0.654799185888738,0.62550881953867,0.683175033921303,0.486
+"Reducing consumption of natural resources","Matched non-adopters",0.544097693351425,0.546259837177748,0.514246947082768,0.578697421981004,0.572
+"Saving energy or switching to sustainable energy sources","AI adopters",0.654002713704206,0.652590909090909,0.620759837177748,0.683853459972863,0.483
+"Saving energy or switching to sustainable energy sources","Matched non-adopters",0.573270013568521,0.575666214382632,0.542045454545455,0.608548168249661,0.556
+"Developing sustainable products or services","AI adopters",0.480325644504749,0.477812075983718,0.441655359565807,0.510854816824966,0.46
+"Developing sustainable products or services","Matched non-adopters",0.350746268656716,0.352808005427408,0.322930800542741,0.384667571234735,0.558

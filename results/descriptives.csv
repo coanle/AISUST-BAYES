@@ -1,0 +1,28 @@
+"Variable","Category","N","pct"
+"Firm size","Medium",1518,17.73
+"Firm size","Micro",4795,56
+"Firm size","Small",2249,26.27
+"Region","Baltic States",1069,12.49
+"Region","Central Eastern Europe",1369,15.99
+"Region","Central Europe",692,8.08
+"Region","Eastern Europe",1426,16.65
+"Region","Northern Europe",953,11.13
+"Region","Southern Europe",1666,19.46
+"Region","Western Europe",1387,16.2
+"Sector","Construction",852,9.95
+"Sector","Knowledge services",2029,23.7
+"Sector","Manufacturing",1629,19.03
+"Sector","Primary & utilities",159,1.86
+"Sector","Public & social & arts",680,7.94
+"Sector","Trade & hospitality",3213,37.53
+"Other digital technologies use","0",2790,32.59
+"Other digital technologies use","1",5772,67.41
+"AI use","0",7088,82.78
+"AI use","1",1474,17.22
+"Firm age","Mean",22.7839289885541,NA
+"Firm age","Standard deviation",20.1466306576982,NA
+"Annual sales turnover","Mean",3154981.78486335,NA
+"Annual sales turnover","Standard deviation",6973245.7751968,NA
+"Number of employees","Mean",24.9792104648447,NA
+"Number of employees","Standard deviation",40.4432806944558,NA
+"Total sample size","",8562,100
